@@ -1,8 +1,8 @@
-# PoE2 MapHack
+# Path of Exile 2 MapHack
 
 Download: soon
 
-MapHack for PoE2: full map reveal with exit, waypoint and boss marks.
+MapHack for Path of Exile 2: full map reveal with exit, waypoint and boss marks.
 
 ## What it shows
 
@@ -17,7 +17,7 @@ Fog removed only on the overlay, the in-game map is untouched.
 
 ## Install
 
-Admin loader, PoE2, INSERT, F9.
+Admin loader, Path of Exile 2, INSERT, F9.
 
 ## Notes
 
